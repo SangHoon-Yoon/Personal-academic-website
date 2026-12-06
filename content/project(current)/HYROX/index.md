@@ -1,5 +1,5 @@
 ---
-title: HYROX study
+title: HYROX
 summary: How does prior workstation affect subsequent run?
 
 date: "2026-12-01"

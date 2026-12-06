@@ -1,5 +1,5 @@
 ---
-title: Glycogen-Durability study
+title: Glycogen-Durability
 summary: The effects of reduced muscle glycogen on durability during  prolonged cycling. 
 
 date: "2026-12-01"
